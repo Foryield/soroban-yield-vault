@@ -1,7 +1,7 @@
 {
   "contract": "CACZE525I6OY7ASL2UUSHCWY45QA4PXZ3BB3ZEUT6UUUYCFHDVQESEDF",
   "network": "testnet",
-  "lastLedger": 6017592,
+  "lastLedger": 6039704,
   "missed": [],
   "events": [
     {
@@ -1049,6 +1049,29 @@
           "1089400000",
           "1795996800",
           "1095700000"
+        ]
+      }
+    },
+    {
+      "id": "0025940309682712576-0000000000",
+      "contract": "CACZE525I6OY7ASL2UUSHCWY45QA4PXZ3BB3ZEUT6UUUYCFHDVQESEDF",
+      "ledger": 6039699,
+      "closedAt": "2026-12-02T14:35:41Z",
+      "txHash": "7176f16144a2ff90b1541d7924b873076d41111b7e105af46ae2eb1f1e65d16e",
+      "topics": [
+        "AAAADwAAAAVwcmljZQAAAA==",
+        "AAAAEgAAAAAAAAAAsKEDhWM4aCgIpDWWuVjQf8uy1296yrJk/gcAHol0sXk="
+      ],
+      "value": "AAAAEAAAAAEAAAADAAAACgAAAAAAAAAAAAAAAEECwuAAAAAFAAAAAGsODgAAAAAKAAAAAAAAAAAAAAAAQO7swA==",
+      "decoded": {
+        "topics": [
+          "price",
+          "GCYKCA4FMM4GQKAIUQ2ZNOKY2B74XMWXN55MVMTE7YDQAHUJOSYXSTTR"
+        ],
+        "value": [
+          "1090700000",
+          "1796083200",
+          "1089400000"
         ]
       }
     }

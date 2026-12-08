@@ -1,7 +1,7 @@
 {
   "contract": "CBESWJ4CXLWEFU33HEEMJFT4SAYV5PW6LPEBAYRQBAPKIGRFSVBWXVOV",
   "network": "testnet",
-  "lastLedger": 6137029,
+  "lastLedger": 6139720,
   "missed": [],
   "events": [
     {
@@ -874,6 +874,27 @@
         "value": {
           "seq": "37",
           "total_assets": "28236073",
+          "total_shares": "28202749"
+        }
+      }
+    },
+    {
+      "id": "0026369875131838464-0000000000",
+      "contract": "CBESWJ4CXLWEFU33HEEMJFT4SAYV5PW6LPEBAYRQBAPKIGRFSVBWXVOV",
+      "ledger": 6139715,
+      "closedAt": "2026-12-08T09:30:24Z",
+      "txHash": "e51feee8c79f9ee35670038178c23ac45a6c28ba69a788c04a57ac556bbee8f6",
+      "topics": [
+        "AAAADwAAAANuYXYA"
+      ],
+      "value": "AAAAEQAAAAEAAAADAAAADwAAAANzZXEAAAAABQAAAAAAAAAmAAAADwAAAAx0b3RhbF9hc3NldHMAAAAKAAAAAAAAAAAAAAAAAa/RjAAAAA8AAAAMdG90YWxfc2hhcmVzAAAACgAAAAAAAAAAAAAAAAGuVv0=",
+      "decoded": {
+        "topics": [
+          "nav"
+        ],
+        "value": {
+          "seq": "38",
+          "total_assets": "28299660",
           "total_shares": "28202749"
         }
       }

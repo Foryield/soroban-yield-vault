@@ -26,6 +26,9 @@ jobs:
           persist-credentials: false
 
       - name: Scout
+        # Upstream image broken since 2026-11-18 (CoinFabrik/scout-audit#350).
+        # Remove continue-on-error once a fixed image ships.
+        continue-on-error: true
         uses: coinfabrik/scout-actions@v3.2
         with:
           working_directory: contracts/${{ matrix.contract }}

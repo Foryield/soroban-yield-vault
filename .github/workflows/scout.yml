@@ -1,0 +1,64 @@
+name: Security analysis
+
+# Static security analysis of the Soroban contracts with CoinFabrik Scout,
+# the analyser listed by the Stellar security tooling page. It reports
+# without blocking: each finding is triaged in docs/security/tooling-report.md.
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scout:
+    name: Scout (${{ matrix.contract }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        contract: [vault, router, strategy-aquarius]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Scout
+        # Upstream image broken since 2026-11-18 (CoinFabrik/scout-audit#350).
+        # Remove continue-on-error once a fixed image ships.
+        continue-on-error: true
+        uses: coinfabrik/scout-actions@v3.2
+        with:
+          working_directory: contracts/${{ matrix.contract }}
+          fail_on_error: false
+
+      - name: Report
+        if: ${{ !cancelled() }}
+        run: |
+          ls -la
+          for f in report.md report.json; do
+            [ -f "$f" ] && { echo "== $f"; cat "$f"; } || true
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: scout-${{ matrix.contract }}
+          path: |
+            report.md
+            report.json
+          if-no-files-found: warn
+
+  cargo-audit:
+    name: cargo audit (RustSec)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install cargo-audit
+        run: cargo install cargo-audit --locked
+      - name: Audit dependencies
+        run: cargo audit

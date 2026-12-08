@@ -1,0 +1,12 @@
+# cargo audit exceptions, reviewed 2026-12-08 (docs/security/tooling-report.md).
+# None of these crates is compiled into the contract wasm: they come from the
+# native Soroban test host (soroban-env-host, via soroban-sdk testutils) or
+# from a build script (crate-git-revision). Re-check on every soroban-sdk bump.
+[advisories]
+ignore = [
+  "RUSTSEC-2026-0387", # crypto-bigint 0.5.5, timing: k256 in soroban-env-host (tests only)
+  "RUSTSEC-2026-0620", # curve25519-dalek 4.1.3, AVX-512 backend: ed25519-dalek in soroban-env-host (tests only)
+  "RUSTSEC-2026-0649", # serde_json 1.0.150: crate-git-revision build script only
+  "RUSTSEC-2026-0650", # serde_json 1.0.150: crate-git-revision build script only
+  "RUSTSEC-2026-0659", # serde_json 1.0.150: crate-git-revision build script only
+]

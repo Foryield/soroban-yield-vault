@@ -131,8 +131,8 @@ exercises it. Tests are in `contracts/*/src/test*.rs`.
 
 - 375 tests in CI, 96.63% line coverage on production code, property-based
   invariant test over random operation sequences.
-- Static analysis with CoinFabrik Scout, triaged in
-  [`scout-report.md`](scout-report.md).
+- Security tooling (clippy, cargo audit, CoinFabrik Scout) and its results:
+  [`tooling-report.md`](tooling-report.md).
 - The open items O1 to O3 are listed for the auditor.
 
 ## 5. Out of scope

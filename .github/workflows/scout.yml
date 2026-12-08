@@ -2,7 +2,7 @@ name: Security analysis
 
 # Static security analysis of the Soroban contracts with CoinFabrik Scout,
 # the analyser listed by the Stellar security tooling page. It reports
-# without blocking: each finding is triaged in docs/security/scout-report.md.
+# without blocking: each finding is triaged in docs/security/tooling-report.md.
 
 on:
   pull_request:

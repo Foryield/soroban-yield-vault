@@ -1,7 +1,7 @@
 {
   "contract": "CCXPS66KJHVMXRFHYXVPGOJKPH3LWBIAA4WVNV6BYJXFYKKEBCCLYVMP",
   "network": "testnet",
-  "lastLedger": 6374628,
+  "lastLedger": 6390882,
   "missed": [],
   "events": [
     {
@@ -3132,6 +3132,58 @@
           "seq": "120",
           "total_assets": "70558878",
           "total_shares": "61021637"
+        }
+      }
+    },
+    {
+      "id": "0027448599117897728-0000000000",
+      "contract": "CCXPS66KJHVMXRFHYXVPGOJKPH3LWBIAA4WVNV6BYJXFYKKEBCCLYVMP",
+      "ledger": 6390875,
+      "closedAt": "2026-12-22T22:20:32Z",
+      "txHash": "dc485381edb0a58623a3c5579bccf976da0f09132e7f9a136ffe2089f7dddd5c",
+      "topics": [
+        "AAAADwAAAApmZWVfbWludGVkAAA=",
+        "AAAADwAAAARtZ210"
+      ],
+      "value": "AAAAEQAAAAEAAAALAAAADwAAAApmZWVfYXNzZXRzAAAAAAAKAAAAAAAAAAAAAAAAAAAONQAAAA8AAAAKZmVlX3NoYXJlcwAAAAAACgAAAAAAAAAAAAAAAAAADEkAAAAPAAAACWh3bV9hZnRlcgAAAAAAAAoAAAAAAAAAAAAAAABFIE3VAAAADwAAAApod21fYmVmb3JlAAAAAAAKAAAAAAAAAAAAAAAARSBN1QAAAA8AAAAKcGVyaW9kX2VuZAAAAAAABQAAAABrKvewAAAADwAAAAxwZXJpb2Rfc3RhcnQAAAAFAAAAAGspujAAAAAPAAAACHJhdGVfYnBzAAAAAwAAAMgAAAAPAAAACXJlY2lwaWVudAAAAAAAABIAAAAAAAAAACZJM1u2jOA3LrTkaS47O3l296l+ONMwt+kkO6aA5BvxAAAADwAAAANzZXEAAAAABQAAAAAAAAB5AAAADwAAAAx0b3RhbF9hc3NldHMAAAAKAAAAAAAAAAAAAAAABDSkngAAAA8AAAAMdG90YWxfc2hhcmVzAAAACgAAAAAAAAAAAAAAAAOjKg4=",
+      "decoded": {
+        "topics": [
+          "fee_minted",
+          "mgmt"
+        ],
+        "value": {
+          "fee_assets": "3637",
+          "fee_shares": "3145",
+          "hwm_after": "1159744981",
+          "hwm_before": "1159744981",
+          "period_end": "1797978032",
+          "period_start": "1797896752",
+          "rate_bps": 200,
+          "recipient": "GATESM23W2GOANZOWTSGSLR3HN4XN55JPY4NGMFX5ESDXJUA4QN7DLZL",
+          "seq": "121",
+          "total_assets": "70558878",
+          "total_shares": "61024782"
+        }
+      }
+    },
+    {
+      "id": "0027448599117897728-0000000001",
+      "contract": "CCXPS66KJHVMXRFHYXVPGOJKPH3LWBIAA4WVNV6BYJXFYKKEBCCLYVMP",
+      "ledger": 6390875,
+      "closedAt": "2026-12-22T22:20:32Z",
+      "txHash": "dc485381edb0a58623a3c5579bccf976da0f09132e7f9a136ffe2089f7dddd5c",
+      "topics": [
+        "AAAADwAAAANuYXYA"
+      ],
+      "value": "AAAAEQAAAAEAAAADAAAADwAAAANzZXEAAAAABQAAAAAAAAB6AAAADwAAAAx0b3RhbF9hc3NldHMAAAAKAAAAAAAAAAAAAAAABDSkngAAAA8AAAAMdG90YWxfc2hhcmVzAAAACgAAAAAAAAAAAAAAAAOjKg4=",
+      "decoded": {
+        "topics": [
+          "nav"
+        ],
+        "value": {
+          "seq": "122",
+          "total_assets": "70558878",
+          "total_shares": "61024782"
         }
       }
     }
